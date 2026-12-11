@@ -1,3 +1,21 @@
+<!-- ditronix-code-index -->
+## Example index
+
+Read the chosen example’s README, configuration and source header before building or flashing. Match its board or hardware revision, dependencies, upload port and serial settings to your setup.
+
+| Folder | Contents |
+| --- | --- |
+| [CMIS-1 Test Code Calibrate Current Sensor](CMIS-1_Test_Code_Calibrate_Current_Sensor/) | Arduino sketches. |
+| [CMIS-1 Test Code Calibrate Current Sensor Averaging](CMIS-1_Test_Code_Calibrate_Current_Sensor_Averaging/) | Arduino sketches. |
+| [CMIS-1 Test Code CT Clamp](CMIS-1_Test_Code_CT_Clamp/) | Arduino sketches. |
+| [CMIS-1 Test Code CT Clamp and OLED Display](CMIS-1_Test_Code_CT_Clamp_and_OLED_Display/) | Arduino sketches. |
+| [CMIS-1 Test Code NTC Temperature](CMIS-1_Test_Code_NTC_Temperature/) | Arduino sketches. |
+| [CMIS-1 Test Code OLED](CMIS-1_Test_Code_OLED/) | Arduino sketches. |
+| [CMIS-1 Test Code RGB LED](CMIS-1_Test_Code_RGB_LED/) | Arduino sketches. |
+| [CMIS-1 Test Code Wifi](CMIS-1_Test_Code_Wifi/) | Arduino sketches. |
+| [CMIS 1 Test Code I2C Scanner EEPROM](CMIS_1_Test_Code_I2C_Scanner_EEPROM/) | Arduino sketches. |
+<!-- /ditronix-code-index -->
+
 **CMIS ESP32 Current Monitor IoT Sensors**
 
 ------------

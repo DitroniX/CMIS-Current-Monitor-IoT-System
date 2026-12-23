@@ -2,6 +2,12 @@
 
 CMIS features include ESP32 MODBUS EEPROM CT Clamp Multi-Current Voltage
 
+<!-- ditronix-guide-links -->
+## Find a guide
+
+[Project overview](https://docs.ditronix.net/projects/cmis/) · [Code docs](https://docs.ditronix.net/code/CMIS-Current-Monitor-IoT-System/) · [GitHub Wiki](https://github.com/DitroniX/CMIS-Current-Monitor-IoT-System/wiki) · [Discussions](https://github.com/DitroniX/CMIS-Current-Monitor-IoT-System/discussions)
+<!-- /ditronix-guide-links -->
+
 UPDATE: 20th April 2026.  This evaluation board is no longer supported.
 
 ![Display-Type-B](https://ditronix.net/wp-content/uploads/2022/09/CMIS-1-2209-102-PCB-Populated-No-PTH-scaled.jpg?raw=true)
@@ -96,4 +102,3 @@ Code/
 
 See `Code/` for the complete firmware and example sources.
 <!-- /codex-root-tree -->
-

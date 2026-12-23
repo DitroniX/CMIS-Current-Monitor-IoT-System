@@ -1,12 +1,30 @@
-## CMIS (Current Monitor IoT System) SDK
+# CMIS (Current Monitor IoT System) SDK
 
-CMIS features include ESP32 MODBUS EEPROM CT Clamp Multi-Current Voltage
+<!-- ditronix-project-overview -->
+CMIS is a retained ESP32 evaluation project for multi-channel current and voltage monitoring.
+<!-- /ditronix-project-overview -->
 
 <!-- ditronix-guide-links -->
 ## Find a guide
 
 [Project overview](https://docs.ditronix.net/projects/cmis/) · [Code docs](https://docs.ditronix.net/code/CMIS-Current-Monitor-IoT-System/) · [GitHub Wiki](https://github.com/DitroniX/CMIS-Current-Monitor-IoT-System/wiki) · [Board updates (GitHub Wiki)](https://github.com/DitroniX/CMIS-Current-Monitor-IoT-System/wiki/Updates) · [Discussions](https://github.com/DitroniX/CMIS-Current-Monitor-IoT-System/discussions)
 <!-- /ditronix-guide-links -->
+
+<!-- ditronix-project-at-a-glance -->
+## Board at a glance
+
+| What it offers | Details |
+| --- | --- |
+| Status | Evaluation board; no longer supported. |
+| Controller | ESP32-WROOM. |
+| Current sensing | Four isolated bidirectional AC/DC current sensors. |
+| Interfaces | SPI, I²C and OLED display connections. |
+| Development | Bring-up examples and board configuration notes. |
+<!-- /ditronix-project-at-a-glance -->
+
+CMIS features include ESP32 MODBUS EEPROM CT Clamp Multi-Current Voltage
+
+
 
 UPDATE: 20th April 2026.  This evaluation board is no longer supported.
 

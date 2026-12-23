@@ -58,3 +58,14 @@ Dave Williams | G8PUO | DitroniX 1981-2024 | ditronix.net
 ---
 
 DitroniX · STEM technology for the community · CMIS Current Monitor
+
+<!-- ditronix-image-thumbnails -->
+## Image previews
+
+Select a thumbnail or filename to view the original image.
+
+| Preview | Preview | Preview |
+| --- | --- | --- |
+| [<img src="CMIS%20ESP32%20SDK%20v1%202211-105%20PCB%203D%20Bottom%20Angled.png" alt="CMIS ESP32 SDK v1 2211-105 PCB 3D Bottom Angled" width="180" loading="lazy">](CMIS%20ESP32%20SDK%20v1%202211-105%20PCB%203D%20Bottom%20Angled.png)<br>[CMIS ESP32 SDK v1 2211-105 PCB 3D Bottom Angled.png](CMIS%20ESP32%20SDK%20v1%202211-105%20PCB%203D%20Bottom%20Angled.png) | [<img src="CMIS%20ESP32%20SDK%20v1%202211-105%20PCB%203D%20Bottom.png" alt="CMIS ESP32 SDK v1 2211-105 PCB 3D Bottom" width="180" loading="lazy">](CMIS%20ESP32%20SDK%20v1%202211-105%20PCB%203D%20Bottom.png)<br>[CMIS ESP32 SDK v1 2211-105 PCB 3D Bottom.png](CMIS%20ESP32%20SDK%20v1%202211-105%20PCB%203D%20Bottom.png) | [<img src="CMIS%20ESP32%20SDK%20v1%202211-105%20PCB%203D%20Top%20Angled.png" alt="CMIS ESP32 SDK v1 2211-105 PCB 3D Top Angled" width="180" loading="lazy">](CMIS%20ESP32%20SDK%20v1%202211-105%20PCB%203D%20Top%20Angled.png)<br>[CMIS ESP32 SDK v1 2211-105 PCB 3D Top Angled.png](CMIS%20ESP32%20SDK%20v1%202211-105%20PCB%203D%20Top%20Angled.png) |
+| [<img src="CMIS%20ESP32%20SDK%20v1%202211-105%20PCB%203D%20Top.png" alt="CMIS ESP32 SDK v1 2211-105 PCB 3D Top" width="180" loading="lazy">](CMIS%20ESP32%20SDK%20v1%202211-105%20PCB%203D%20Top.png)<br>[CMIS ESP32 SDK v1 2211-105 PCB 3D Top.png](CMIS%20ESP32%20SDK%20v1%202211-105%20PCB%203D%20Top.png) | [<img src="CMIS%20ESP32%20SDK%20v1%202211-105%20PCB%20Components.png" alt="CMIS ESP32 SDK v1 2211-105 PCB Components" width="180" loading="lazy">](CMIS%20ESP32%20SDK%20v1%202211-105%20PCB%20Components.png)<br>[CMIS ESP32 SDK v1 2211-105 PCB Components.png](CMIS%20ESP32%20SDK%20v1%202211-105%20PCB%20Components.png) | [<img src="ESP32-WROOM-32%20Pin%20Connections.png" alt="ESP32-WROOM-32 Pin Connections" width="180" loading="lazy">](ESP32-WROOM-32%20Pin%20Connections.png)<br>[ESP32-WROOM-32 Pin Connections.png](ESP32-WROOM-32%20Pin%20Connections.png) |
+<!-- /ditronix-image-thumbnails -->
